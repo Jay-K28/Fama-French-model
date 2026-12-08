@@ -163,6 +163,10 @@ step,test,item,verdict
 8,Momentum variant active return vs EW universe,Cost 0.25% (Phase 3) | First half,Fragile
 8,Momentum variant active return vs EW universe,Cost 0.25% (Phase 3) | Second half,Pass
 8,Momentum variant active return vs EW universe,Cost 0.25% (Phase 3) | Excl. Covid,Pass
+8,Momentum variant active return vs Nifty 500,Cost 0.50% | Full sample,Pass
+8,Momentum variant active return vs Nifty 500,Cost 0.25% (Phase 3) | First half,Pass
+8,Momentum variant active return vs Nifty 500,Cost 0.25% (Phase 3) | Second half,Fragile
+8,Momentum variant active return vs Nifty 500,Cost 0.25% (Phase 3) | Excl. Covid,Pass
 8,"Portfolio FF5 alpha, sub-period",First half,Fragile
 8,"Portfolio FF5 alpha, sub-period",Second half,Pass
 8,"Portfolio FF5 alpha, sub-period",Excl. Covid,Fragile
