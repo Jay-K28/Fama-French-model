@@ -1,0 +1,3 @@
+portfolio,current_drawdown_%,max_drawdown_%,last_peak,months_since_peak
+"FF5 score, equal weight",-4.908122580551144,-66.33311314308979,2026-08-31,1
+"FF5 + momentum score, equal weight",-4.24333961483091,-55.11980890598611,2026-05-31,4
